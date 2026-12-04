@@ -752,11 +752,177 @@
       "license_url" : "https://www.apache.org/licenses/LICENSE-2.0",
       "min_ram_gb" : 8,
       "name" : "Qwen3 4B Instruct 2507 (4-bit MLX)",
-      "notes" : "Default recap model for 8 GB and up (decisions §14.3).",
+      "notes" : "Recap model for Macs with 8 to 15 GB; reads long meetings in parts (decisions §14.3).",
       "revision" : "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
       "role" : "llm",
       "runtime" : "mlx",
       "size_mb" : 2279
+    },
+    {
+      "adapter" : "mlx-llm",
+      "added" : "2026-12-04",
+      "commercial_use" : true,
+      "files" : [
+        {
+          "git_sha1" : "52373fe24473b1aa44333d318f578ae6bf04b49b",
+          "path" : ".gitattributes",
+          "size" : 1570
+        },
+        {
+          "git_sha1" : "5d6f034671bacd78f078cbdce33e9d1218074b22",
+          "path" : "README.md",
+          "size" : 1954
+        },
+        {
+          "git_sha1" : "a585dec894e63da457d9440ec6aa7caa16d20860",
+          "path" : "chat_template.jinja",
+          "size" : 7756
+        },
+        {
+          "git_sha1" : "0435ae3f4b3c8b907f7359a2f8f7150d316f3435",
+          "path" : "config.json",
+          "size" : 3331
+        },
+        {
+          "path" : "model-00001-of-00002.safetensors",
+          "sha256" : "a68b87558c6ef43f74c2bd63ce7e9092ceddc3101f3def0030774bae5f42aadd",
+          "size" : 5349771222
+        },
+        {
+          "path" : "model-00002-of-00002.safetensors",
+          "sha256" : "b0a770bf8469c7f3f18756a0e0283f1c1174344a83e059a4e483f6af4907352d",
+          "size" : 600449850
+        },
+        {
+          "git_sha1" : "d366fa524ccd8f4ed93a67c7857597dc56172b92",
+          "path" : "model.safetensors.index.json",
+          "size" : 123592
+        },
+        {
+          "git_sha1" : "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+          "path" : "preprocessor_config.json",
+          "size" : 390
+        },
+        {
+          "git_sha1" : "7ad6acdf4203f22b7b990e36ccc3a1fe38563d5e",
+          "path" : "processor_config.json",
+          "size" : 1300
+        },
+        {
+          "path" : "tokenizer.json",
+          "sha256" : "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+          "size" : 19989343
+        },
+        {
+          "git_sha1" : "a068e2468cff426a9b105006e74e044030a6faf4",
+          "path" : "tokenizer_config.json",
+          "size" : 1139
+        },
+        {
+          "git_sha1" : "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+          "path" : "video_preprocessor_config.json",
+          "size" : 385
+        },
+        {
+          "git_sha1" : "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+          "path" : "vocab.json",
+          "size" : 6722759
+        }
+      ],
+      "gated" : false,
+      "hf_repo" : "mlx-community/Qwen3.5-9B-MLX-4bit",
+      "id" : "qwen3.5-9b",
+      "languages" : [
+        "de",
+        "en"
+      ],
+      "license" : "Apache-2.0",
+      "license_url" : "https://www.apache.org/licenses/LICENSE-2.0",
+      "min_ram_gb" : 16,
+      "name" : "Qwen 3.5 9B (4-bit MLX)",
+      "notes" : "Recap model for 16 to 23 GB: reads the whole meeting at once; tested on a German negotiation call (decisions D83).",
+      "revision" : "938d8919941c6e7efd3c7150eff7fe9d12afa631",
+      "role" : "llm",
+      "runtime" : "mlx",
+      "size_mb" : 5978
+    },
+    {
+      "adapter" : "mlx-llm",
+      "added" : "2026-12-04",
+      "commercial_use" : true,
+      "files" : [
+        {
+          "git_sha1" : "52373fe24473b1aa44333d318f578ae6bf04b49b",
+          "path" : ".gitattributes",
+          "size" : 1570
+        },
+        {
+          "git_sha1" : "e9f0bd22279d20ec23084290be3276d85f3c255f",
+          "path" : "README.md",
+          "size" : 84
+        },
+        {
+          "git_sha1" : "e61bbfe9a31db79ea1e4e557b046f895ad7899d0",
+          "path" : "chat_template.jinja",
+          "size" : 17466
+        },
+        {
+          "git_sha1" : "d70dc3961e79b7bc4f4aef8eb875d67ebd144527",
+          "path" : "config.json",
+          "size" : 5415
+        },
+        {
+          "git_sha1" : "d09dccf1b9aee197ef72a6e88a1ceff74b842ff3",
+          "path" : "generation_config.json",
+          "size" : 260
+        },
+        {
+          "path" : "model-00001-of-00002.safetensors",
+          "sha256" : "0d58feed0c98a69c07317b4481aeae5ab2785f12a496ea96ab24c4842808de78",
+          "size" : 5351756584
+        },
+        {
+          "path" : "model-00002-of-00002.safetensors",
+          "sha256" : "5b00a1bcb596ce6e827b4cdea6ecf2a0f35bb01306eb87c1ea4b3bcde36c7755",
+          "size" : 1389282927
+        },
+        {
+          "git_sha1" : "c50946ccb1c9cbd9c5410164b0e8b7251062ac78",
+          "path" : "model.safetensors.index.json",
+          "size" : 135329
+        },
+        {
+          "git_sha1" : "62a14d5cc4040dc144f6454faa603fc45036a1e0",
+          "path" : "processor_config.json",
+          "size" : 868
+        },
+        {
+          "path" : "tokenizer.json",
+          "sha256" : "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "size" : 32169626
+        },
+        {
+          "git_sha1" : "5c5c5b11eeb9f94ce14c6a7b058745662ae9f68a",
+          "path" : "tokenizer_config.json",
+          "size" : 2719
+        }
+      ],
+      "gated" : false,
+      "hf_repo" : "mlx-community/gemma-4-12B-it-4bit",
+      "id" : "gemma-4-12b",
+      "languages" : [
+        "de",
+        "en"
+      ],
+      "license" : "Apache-2.0",
+      "license_url" : "https://ai.google.dev/gemma/docs/gemma_4_license",
+      "min_ram_gb" : 24,
+      "name" : "Gemma 4 12B (4-bit MLX)",
+      "notes" : "Best recap model for 24 GB and up: complete, correct summaries and owners in the German test call (decisions D83).",
+      "revision" : "73bcf09092aa277861d5a191b989b666f7f32e8f",
+      "role" : "llm",
+      "runtime" : "mlx",
+      "size_mb" : 6774
     },
     {
       "adapter" : "mlx-llm",
@@ -837,6 +1003,6 @@
       "size_mb" : 985
     }
   ],
-  "updated" : "2026-11-19",
-  "version" : 1
+  "updated" : "2026-12-04",
+  "version" : 2
 }
